@@ -1,0 +1,25 @@
+{
+  "name": "@luckylillia/plugin-theme-paper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "素纸：米白与炭黑的纯色背景、直角卡片 WebUI 主题",
+  "main": "./lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "assets", "GUIDE.md", "LICENSE"],
+  "author": { "name": "LuckyLilliaDev", "url": "https://github.com/LuckyLilliaDev" },
+  "license": "MIT",
+  "engines": { "node": ">=22.15" },
+  "keywords": ["luckylillia-plugin", "theme", "paper", "webui"],
+  "peerDependencies": { "@luckylillia/plugin-sdk": "^1.0.1" },
+  "scripts": { "build": "node scripts/build.mjs", "prepack": "npm run build" },
+  "llbot": {
+    "title": "素纸主题",
+    "description": "米白与炭黑的纯色背景、直角卡片。通过 WebUI 页面设置选择主题与亮暗模式。",
+    "category": "theme",
+    "icon": "assets/icon.svg",
+    "details": "GUIDE.md",
+    "webui": "./lib/client/index.js",
+    "service": { "required": [], "implements": [] }
+  },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org" }
+}
