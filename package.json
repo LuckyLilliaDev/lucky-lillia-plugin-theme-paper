@@ -1,6 +1,6 @@
 {
   "name": "@luckylillia-dev/plugin-theme-paper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "素纸：米白与炭黑的纯色背景、直角卡片 WebUI 主题",
   "main": "./lib/index.js",
