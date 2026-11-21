@@ -17,4 +17,4 @@ npm run build
 npm pack
 ```
 
-将生成的安装包导入 WebUI「插件 → 本地安装」。包名为 `@luckylillia/plugin-theme-paper`，分类为 `theme`。前端使用宿主的主题注册能力，不加载外部图片、字体或脚本，没有构建依赖。
+将生成的安装包导入 WebUI「插件 → 本地安装」。包名为 `@luckylillia-dev/plugin-theme-paper`，分类为 `theme`。前端使用宿主的主题注册能力，不加载外部图片、字体或脚本，没有构建依赖。
